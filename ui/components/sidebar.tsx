@@ -5,7 +5,7 @@ import { usePathname, useRouter } from "next/navigation";
 import { useState, useEffect } from "react";
 import {
   LayoutGrid, Users, Phone, BarChart2,
-  Wand2, Settings, ChevronLeft, LogOut, User, Send, Megaphone,
+  Wand2, Settings, ChevronLeft, LogOut, User, Send, Megaphone, Boxes,
 } from "lucide-react";
 import { clearSession, useAuth } from "@/lib/auth";
 
@@ -21,6 +21,7 @@ const WORKSPACE_NAV = [
 ];
 
 const TOOLS_NAV = [
+  { href: "/skills",   label: "Skills",   Icon: Boxes },
   { href: "/studio",   label: "Studio",   Icon: Wand2 },
   { href: "/settings", label: "Settings", Icon: Settings },
 ];
@@ -75,7 +76,7 @@ export function Sidebar() {
           </div>
           <div className="overflow-hidden">
             <div className="text-sm font-semibold tracking-tight whitespace-nowrap">PitchPerfect</div>
-            <div className="text-[10px] text-ink-mute whitespace-nowrap">Admin console · Rupeezy</div>
+            <div className="text-[10px] text-ink-mute whitespace-nowrap">Voice agents for Indian SMBs</div>
           </div>
         </Link>
 
